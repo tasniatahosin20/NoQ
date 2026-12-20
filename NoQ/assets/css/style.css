@@ -1,0 +1,162 @@
+
+/* =========================================
+   REUSABLE BUSINESS SIDEBAR
+========================================= */
+
+.business-layout {
+    display: flex;
+    min-height: 100vh;
+    background: var(--noq-cream);
+}
+
+.business-sidebar {
+    width: 255px;
+    min-width: 255px;
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px 17px;
+
+    background: var(--noq-navy);
+    color: var(--noq-cream);
+
+    overflow-y: auto;
+}
+
+.business-sidebar-brand {
+    padding: 5px 12px 25px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.business-sidebar-brand h2 {
+    color: var(--noq-cream);
+    font-size: 28px;
+    margin: 0 0 5px;
+    font-weight: 800;
+}
+
+.business-sidebar-brand p {
+    color: var(--noq-cream);
+    font-size: 12px;
+    margin: 0;
+}
+
+.business-sidebar-account {
+    padding: 21px 12px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.business-sidebar-account span {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 7px;
+    opacity: .8;
+}
+
+.business-sidebar-account strong {
+    display: block;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.business-sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 21px;
+}
+
+.business-sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 13px 12px;
+
+    color: var(--noq-cream);
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    transition: .25s ease;
+}
+
+.business-sidebar-nav a:hover {
+    background: rgba(125,159,129,.25);
+    transform: translateX(3px);
+}
+
+.business-sidebar-nav a.active {
+    background: var(--noq-sage);
+    color: white;
+}
+
+.sidebar-icon {
+    width: 22px;
+    min-width: 22px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.business-sidebar-footer {
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.business-sidebar-footer .noq-button {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Main workspace */
+
+.business-main {
+    flex: 1;
+    min-width: 0;
+    padding: 28px 32px;
+}
+
+/* Responsive */
+
+@media(max-width: 850px) {
+
+    .business-layout {
+        flex-direction: column;
+    }
+
+    .business-sidebar {
+        position: relative;
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 0;
+    }
+
+    .business-sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .business-sidebar-nav a {
+        flex: 1 1 145px;
+    }
+
+    .business-sidebar-footer {
+        margin-top: 15px;
+    }
+
+    .business-sidebar-footer .noq-button {
+        max-width: 180px;
+    }
+
+    .business-main {
+        padding: 20px 16px;
+    }
+}
